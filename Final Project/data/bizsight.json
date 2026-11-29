@@ -12,7 +12,7 @@
       "name": "Rice 5kg",
       "category": "Grocery",
       "price": 280,
-      "stock": 47
+      "stock": 45
     },
     {
       "id": 2,
@@ -33,7 +33,7 @@
       "name": "Laundry Soap",
       "category": "Household",
       "price": 35,
-      "stock": 28
+      "stock": 25
     },
     {
       "id": 5,
@@ -147,8 +147,34 @@
       "unit_price": 280,
       "total": 280,
       "payment": "Cash"
+    },
+    {
+      "id": 9,
+      "transaction_code": "BS-0000009",
+      "sale_date": "2026-11-29T08:30:26.597Z",
+      "customer": "Leon Kennedy",
+      "productId": 4,
+      "product_name": "Laundry Soap",
+      "category": "Household",
+      "quantity": 3,
+      "unit_price": 35,
+      "total": 105,
+      "payment": "Cash"
+    },
+    {
+      "id": 10,
+      "transaction_code": "BS-0000010",
+      "sale_date": "2026-11-29T08:30:44.685Z",
+      "customer": "Ada Wong",
+      "productId": 1,
+      "product_name": "Rice 5kg",
+      "category": "Grocery",
+      "quantity": 2,
+      "unit_price": 280,
+      "total": 560,
+      "payment": "Cash"
     }
   ],
   "nextProductId": 7,
-  "nextSaleId": 9
+  "nextSaleId": 11
 }
